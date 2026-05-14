@@ -1,0 +1,4 @@
+GRANT CREATE TABLE TO dreamhome_admin;
+GRANT UNLIMITED TABLESPACE TO dreamhome_admin;
+GRANT CONNECT, RESOURCE, DBA TO dreanhome_admin;
+GRANT CREATE SESSION TO dreamhome_admin;
